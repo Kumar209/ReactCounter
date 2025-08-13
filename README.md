@@ -1,4 +1,4 @@
-# Assignment-2: Counter Application
+# Counter Application
 
 **Website URL:** [https://react2counter.netlify.app/](https://react2counter.netlify.app/)
 
