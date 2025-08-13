@@ -1,12 +1,24 @@
-# React + Vite
+# Assignment-2: Counter Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Website URL:** [https://react2counter.netlify.app/](https://react2counter.netlify.app/)
 
-Currently, two official plugins are available:
+## 📌 Overview
+This project demonstrates a **React Counter Application** built using **both a Class Component** and a **Functional Component**. Each component provides increment and decrement functionality, with constraints to ensure the counter never drops below zero.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The application features:
+- **Attractive and responsive UI**
+- Separate headings for each component
+- Both components displayed **side-by-side** in a row
+- Main heading: **"Assignment-2 Counter Application"**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+- **Two Implementations**:
+  - Class Component Counter
+  - Functional Component Counter (using React Hooks)
+- **Increment (`+`) and Decrement (`-`) Buttons**
+- Prevents counter value from going below zero
+- Responsive layout for optimal viewing across devices
+
+
